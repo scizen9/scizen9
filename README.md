@@ -1,6 +1,11 @@
-## Scizen9's Profile
+### Scizen9's Profile - Don Neill
 
-### Quick links
+Software Group Lead for the Caltech Optical Observatories.
+
+- [Home page](http://sites.astro.caltech.edu/~neill/)
+- [COO page](https://sites.astro.caltech.edu/research/coo/)
+
+## Quick links
 - [PRs waiting on my review that still need an approval](https://github.com/pulls?q=is%3Aopen+is%3Apr+review-requested%3A%40me+-review%3Aapproved+archived%3Afalse)
 - [PRs waiting on my review that are already approved](https://github.com/pulls?q=is%3Aopen+is%3Apr+review-requested%3A%40me+review%3Aapproved+archived%3Afalse)
 
